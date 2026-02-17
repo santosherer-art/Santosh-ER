@@ -1,0 +1,697 @@
+/* 
+   Theme: Royal Professional
+   Colors: Royal Blue, Gold, White, Slate
+   Style: Clean, Geometric, Corporate/Editorial
+*/
+
+/* Import Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&family=Poppins:wght@300;400;600;700&family=Manjari:wght@100;400;700&display=swap');
+
+:root {
+    /* Royal Palette */
+    --primary-bg: #0f172a;
+    /* Deep Royal Blue/Slate */
+    --secondary-bg: #1e293b;
+    /* Lighter Blue/Slate for sections */
+    --card-bg: #ffffff;
+    /* Clean White */
+
+    --accent-gold: #fbbf24;
+    /* Bright Gold */
+    --accent-gold-hover: #d97706;
+
+    --text-main: #0f172a;
+    /* Dark Text for white backgrounds */
+    --text-light: #f8fafc;
+    /* Light Text for dark backgrounds */
+    --text-muted: #64748b;
+    /* Grey text */
+
+    --font-heading: 'Poppins', sans-serif;
+    --font-body: 'Merriweather', serif;
+    /* Excellent for reading, like poems */
+    --font-malayalam: 'Manjari', sans-serif;
+
+    --shadow-card: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    --transition: all 0.3s ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-body);
+    background-color: var(--card-bg);
+    /* Default white background */
+    color: var(--text-main);
+    line-height: 1.8;
+}
+
+h1,
+h2,
+h3,
+h4,
+.nav-links a,
+.btn {
+    font-family: var(--font-heading);
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: var(--transition);
+}
+
+/* --- Navbar --- */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 1.5rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+    background: var(--primary-bg);
+    /* Solid Royal Blue */
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+    color: var(--accent-gold);
+    font-size: 1.8rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    border-bottom: 2px solid var(--accent-gold);
+    padding-bottom: 5px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 2.5rem;
+}
+
+.nav-links li a {
+    color: var(--text-light);
+    font-size: 0.95rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    opacity: 0.8;
+}
+
+.nav-links li a:hover {
+    color: var(--accent-gold);
+    opacity: 1;
+}
+
+.hamburger {
+    display: none;
+    /* Mobile menu trigger */
+    color: var(--text-light);
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+/* --- Hero Section --- */
+.hero-section {
+    height: 100vh;
+    min-height: 600px;
+    background-color: var(--primary-bg);
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    /* Align Left */
+    padding: 0 10%;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Geometric Accent */
+.hero-section::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 40%;
+    height: 100%;
+    background: linear-gradient(135deg, var(--secondary-bg), #334155);
+    clip-path: polygon(20% 0, 100% 0, 100% 100%, 0% 100%);
+    z-index: 0;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 600px;
+    color: var(--text-light);
+}
+
+.hero-subtitle {
+    display: block;
+    color: var(--accent-gold);
+    font-family: var(--font-heading);
+    font-weight: 600;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+    font-size: 1rem;
+}
+
+.hero-content h1 {
+    font-size: 4rem;
+    line-height: 1.1;
+    margin-bottom: 1.5rem;
+    font-weight: 700;
+    color: white;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    opacity: 0.9;
+    margin-bottom: 2.5rem;
+    font-weight: 300;
+    border-left: 3px solid var(--accent-gold);
+    padding-left: 1.5rem;
+}
+
+.btn-group {
+    display: flex;
+    gap: 1rem;
+}
+
+.primary-btn {
+    padding: 1rem 2.5rem;
+    background-color: var(--accent-gold);
+    color: var(--primary-bg);
+    font-weight: 700;
+    border-radius: 4px;
+    /* Slightly boxy for professional look */
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+}
+
+.primary-btn:hover {
+    background-color: white;
+    transform: translateY(-2px);
+}
+
+.secondary-btn {
+    padding: 1rem 2.5rem;
+    background-color: transparent;
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 4px;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+}
+
+.secondary-btn:hover {
+    border-color: var(--accent-gold);
+    color: var(--accent-gold);
+}
+
+/* --- Global Section Styles --- */
+section {
+    padding: 7rem 10%;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 5rem;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    color: var(--primary-bg);
+    margin-bottom: 1rem;
+    position: relative;
+    display: inline-block;
+}
+
+/* Elegant Underline */
+.section-title::after {
+    content: '';
+    display: block;
+    width: 40px;
+    height: 3px;
+    background: var(--accent-gold);
+    margin: 10px auto 0;
+}
+
+.section-subtitle {
+    font-family: var(--font-heading);
+    color: var(--text-muted);
+    font-weight: 300;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 0.85rem;
+}
+
+/* --- About Section --- */
+.about-section {
+    background-color: white;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    align-items: center;
+}
+
+.about-text {
+    font-size: 1.1rem;
+    color: #334155;
+}
+
+.about-text p {
+    margin-bottom: 1.5rem;
+}
+
+.highlight {
+    color: var(--primary-bg);
+    font-weight: 700;
+    background: rgba(251, 191, 36, 0.15);
+    /* Soft gold highlight */
+    padding: 0 4px;
+}
+
+.about-visual {
+    position: relative;
+    height: 100%;
+    min-height: 400px;
+    background: var(--secondary-bg);
+    /* Dark Slate Box */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    box-shadow: 20px 20px 0px var(--accent-gold);
+    /* Architectural Shadow */
+}
+
+.profile-card {
+    text-align: center;
+    color: white;
+}
+
+.profile-card i {
+    font-size: 4rem;
+    color: var(--accent-gold);
+    margin-bottom: 1rem;
+}
+
+.profile-card h3 {
+    font-size: 1.5rem;
+}
+
+/* --- Poems Section --- */
+.poems-section {
+    background-color: #f1f5f9;
+    /* Very light slate/grey */
+}
+
+.poems-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2.5rem;
+}
+
+.poem-card {
+    background: white;
+    padding: 2.5rem;
+    border-radius: 8px;
+    box-shadow: var(--shadow-card);
+    transition: var(--transition);
+    border-top: 4px solid var(--primary-bg);
+    /* Professional accent */
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.poem-card:hover {
+    transform: translateY(-5px);
+    border-top-color: var(--accent-gold);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+.poem-title {
+    font-family: var(--font-malayalam);
+    font-size: 1.6rem;
+    color: var(--primary-bg);
+    margin-bottom: 1.5rem;
+    font-weight: 700;
+}
+
+.poem-preview {
+    font-family: var(--font-malayalam);
+    color: var(--text-muted);
+    line-height: 2;
+    flex-grow: 1;
+    /* Pushes button down */
+    margin-bottom: 2rem;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 5;
+    -webkit-box-orient: vertical;
+}
+
+.read-btn {
+    align-self: flex-start;
+    color: var(--primary-bg);
+    font-family: var(--font-heading);
+    font-weight: 600;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.read-btn i {
+    color: var(--accent-gold);
+    transition: transform 0.3s ease;
+}
+
+.poem-card:hover .read-btn i {
+    transform: translateX(5px);
+}
+
+/* --- Contact Section --- */
+.contact-section {
+    background-color: var(--primary-bg);
+    color: white;
+    text-align: center;
+}
+
+.contact-section .section-title {
+    color: white;
+}
+
+.contact-container {
+    display: flex;
+    justify-content: center;
+    gap: 4rem;
+    flex-wrap: wrap;
+    margin-top: 3rem;
+}
+
+.contact-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.icon-box {
+    width: 70px;
+    height: 70px;
+    border: 2px solid var(--accent-gold);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    color: var(--accent-gold);
+    transition: var(--transition);
+}
+
+.contact-item:hover .icon-box {
+    background-color: var(--accent-gold);
+    color: var(--primary-bg);
+}
+
+.contact-item h3 {
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.contact-item a {
+    color: rgba(255, 255, 255, 0.7);
+    font-family: var(--font-heading);
+}
+
+.contact-item a:hover {
+    color: white;
+}
+
+/* --- Footer --- */
+footer {
+    background-color: #020617;
+    /* Even darker blue */
+    color: #94a3b8;
+    text-align: center;
+    padding: 3rem 0;
+    font-size: 0.9rem;
+}
+
+/* --- Modal --- */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 2000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(15, 23, 42, 0.95);
+    /* Main Blue Overlay */
+    align-items: center;
+    justify-content: center;
+    animation: fadeIn 0.3s;
+}
+
+.modal-content {
+    background-color: white;
+    width: 90%;
+    max-width: 700px;
+    padding: 4rem;
+    border-radius: 2px;
+    text-align: center;
+    position: relative;
+    max-height: 90vh;
+    overflow-y: auto;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+.close-modal {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    font-size: 2rem;
+    color: var(--text-muted);
+    cursor: pointer;
+    line-height: 1;
+}
+
+.close-modal:hover {
+    color: var(--primary-bg);
+}
+
+#modal-title {
+    font-family: var(--font-malayalam);
+    font-size: 2rem;
+    color: var(--primary-bg);
+    margin-bottom: 2rem;
+    border-bottom: 2px solid var(--accent-gold);
+    display: inline-block;
+    padding-bottom: 10px;
+}
+
+.malayalam-text {
+    font-family: var(--font-malayalam);
+    font-size: 1.4rem;
+    line-height: 2.4;
+    color: #333;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* --- Text Animations --- */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes typing {
+    from {
+        width: 0;
+    }
+
+    to {
+        width: 100%;
+    }
+}
+
+@keyframes blink {
+    50% {
+        border-color: transparent;
+    }
+}
+
+@keyframes textShine {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* Animation Classes */
+.animate-title {
+    opacity: 0;
+    /* Starts hidden */
+    animation: fadeInUp 0.8s ease forwards;
+    animation-delay: 0.2s;
+    background: linear-gradient(to right, #ffffff, #fbbf24, #ffffff);
+    background-size: 200% auto;
+    color: #fff;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: fadeInUp 0.8s ease forwards, textShine 3s linear infinite;
+}
+
+.animate-subtitle {
+    display: inline-block;
+    overflow: hidden;
+    /* Ensures the content is not revealed until the animation */
+    border-right: .15em solid var(--accent-gold);
+    /* The typwriter cursor */
+    white-space: nowrap;
+    /* Keeps the content on a single line */
+    margin: 0 auto;
+    /* Gives that scrolling effect as the typing happens */
+    animation:
+        typing 3.5s steps(40, end),
+        blink .75s step-end infinite;
+    max-width: fit-content;
+}
+
+.animate-text {
+    opacity: 0;
+    animation: fadeInUp 0.8s ease forwards;
+    animation-delay: 0.6s;
+}
+
+.animate-btns {
+    opacity: 0;
+    animation: fadeInUp 0.8s ease forwards;
+    animation-delay: 0.9s;
+}
+
+/* Scroll Reveal Class */
+.reveal-text {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease-out;
+}
+
+.reveal-text.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Mobile Responsiveness for Animations */
+@media (max-width: 768px) {
+    .animate-subtitle {
+        white-space: normal;
+        /* Allow wrap on mobile */
+        border-right: none;
+        /* simple fade instead */
+        animation: fadeInUp 1s ease forwards;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        background: var(--primary-bg);
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        padding: 2rem;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .hamburger {
+        display: block;
+    }
+
+    .hero-section {
+        justify-content: center;
+        text-align: center;
+        padding: 0 5%;
+    }
+
+    .hero-section::after {
+        opacity: 0.3;
+        /* Less intrusive on mobile */
+        width: 100%;
+        clip-path: none;
+    }
+
+    .hero-content h1 {
+        font-size: 2.8rem;
+    }
+
+    .hero-content p {
+        border-left: none;
+        padding-left: 0;
+    }
+
+    .btn-group {
+        justify-content: center;
+    }
+
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-visual {
+        min-height: 250px;
+    }
+
+    .contact-container {
+        gap: 3rem;
+    }
+}

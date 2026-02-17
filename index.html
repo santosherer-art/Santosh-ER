@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Santosh ER | Portfolio</title>
+    <meta name="description" content="Portfolio of Santosh ER - Agricultural Assistant and Poet.">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo">Santosh ER</div>
+        <ul class="nav-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#poems">Poems</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <!-- Professional Hero Section -->
+    <header id="hero" class="hero-section">
+        <div class="hero-content">
+            <span class="hero-subtitle animate-subtitle">Agricultural Assistant & Poet</span>
+            <h1 class="animate-title">Santosh ER</h1>
+            <p class="animate-text">Cultivating the earth with dedication, <br> weaving life into words with passion.
+            </p>
+
+            <div class="btn-group animate-btns">
+                <a href="#poems" class="primary-btn">Read Poems</a>
+                <a href="#about" class="secondary-btn">About Me</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="about-section">
+        <div class="section-header reveal-text">
+            <h2 class="section-title">About Me</h2>
+            <span class="section-subtitle">My Background</span>
+        </div>
+
+        <div class="about-grid">
+            <div class="about-text reveal-text">
+                <p>Hello, I am <strong>Santosh ER</strong>. Based in the beautiful landscapes of <span
+                        class="highlight">Pulpally, Wayanad</span>, I maintain a balance between my professional duty to
+                    the land and my personal passion for literature.</p>
+                <p>I have served as an <strong>Agricultural Assistant</strong> for over <span class="highlight">18
+                        years</span>, working closely with nature and the farming community.</p>
+                <p>In my quiet moments, I write. With the support of my wife, <strong>Vidhya</strong>, I have written
+                    over 100 poems. Each poem is a reflection of the world as I see it—simple, profound, and
+                    ever-changing.</p>
+            </div>
+
+            <div class="about-visual">
+                <div class="profile-card">
+                    <i class="fas fa-seedling"></i>
+                    <h3>18 Years</h3>
+                    <p>of Service</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="poems" class="poems-section">
+        <div class="section-header reveal-text">
+            <h2 class="section-title">Selected Poems</h2>
+            <span class="section-subtitle">Verses in Malayalam</span>
+        </div>
+
+        <div id="poems-grid" class="poems-grid">
+            <!-- Poems injected via JS -->
+        </div>
+    </section>
+
+    <div id="poem-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <img id="modal-image" class="modal-cover" src="" alt="Poem Cover" style="display: none;">
+            <h3 id="modal-title"></h3>
+            <div id="modal-body" class="malayalam-text"></div>
+        </div>
+    </div>
+
+    <section id="contact" class="contact-section">
+        <div class="section-header reveal-text">
+            <h2 class="section-title">Contact</h2>
+            <span class="section-subtitle">Get in Touch</span>
+        </div>
+
+        <div class="contact-container">
+            <div class="contact-item">
+                <div class="icon-box">
+                    <i class="fas fa-phone"></i>
+                </div>
+                <h3>Phone</h3>
+                <p><a href="tel:+919947175028">+91 99471 75028</a></p>
+            </div>
+
+            <div class="contact-item">
+                <div class="icon-box">
+                    <i class="fab fa-facebook-f"></i>
+                </div>
+                <h3>Facebook</h3>
+                <p><a href="https://www.facebook.com/share/17sze5Ke2E/" target="_blank">Visit Profile</a></p>
+            </div>
+
+            <div class="contact-item">
+                <div class="icon-box">
+                    <i class="fab fa-instagram"></i>
+                </div>
+                <h3>Instagram</h3>
+                <p><a href="#">Follow Me</a></p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Santosh ER. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
